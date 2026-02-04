@@ -38,7 +38,7 @@ code {
 }
 
 #outputContainer {
-  height: 60%;
+  height: 50%;
   margin: 0;
 }
 
@@ -296,4 +296,13 @@ code {
 
 .blocklyToolboxDiv.hidden {
   display: none !important;
+}
+
+#imageContainer {
+  height: 10%;
+}
+
+#blocklyImage {
+  height: 80%;
+  margin: 3px;
 }

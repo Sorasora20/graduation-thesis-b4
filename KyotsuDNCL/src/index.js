@@ -13,7 +13,6 @@ import { save, load } from "./serialization.js";
 import { toolbox } from "./toolbox.js";
 import "./style/index.css";
 import { setOn } from "./buttonLogic/toggleButton.js";
-
 Blockly.common.defineBlocks(blocks);
 
 const codeDiv = document.getElementById("generatedCode").firstChild;
