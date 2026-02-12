@@ -1,0 +1,11 @@
+export const COLOUR1 = "30";
+export const COLOUR2 = "60";
+export const COLOUR3 = "90";
+export const COLOUR4 = "120";
+export const COLOUR5 = "150";
+export const COLOUR6 = "180";
+export const COLOUR7 = "210";
+export const COLOUR8 = "240";
+export const COLOUR9 = "270";
+export const COLOUR10 = "300";
+export const COLOUR11 = "330";
