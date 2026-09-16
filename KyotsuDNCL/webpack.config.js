@@ -1,4 +1,5 @@
 const path = require('path');
+const CopyPlugin = require("copy-webpack-plugin");
 const HtmlWebpackPlugin = require('html-webpack-plugin');
 
 // Base config that applies to either development or production mode.
@@ -30,6 +31,18 @@ const config = {
     new HtmlWebpackPlugin({
       template: 'src/index.html',
       favicon: 'src/favicon.ico'
+    }),
+    new CopyPlugin({
+      patterns: [
+        {
+          from: "node_modules/blockly/media",
+          to: "media"
+        },
+        {
+          from: "public",
+          to: "." 
+        }
+      ],
     }),
   ],
 };
